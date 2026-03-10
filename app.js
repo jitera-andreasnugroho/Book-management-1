@@ -2,13 +2,14 @@
 const mongoose = require('mongoose');
 const bookRoutes = require('./routes/bookRoutes');
 const todoRoutes = require('./routes/todoRoutes');
+const authorRoutes = require('./routes/authorRoutes');
 
 const app = express();
 
 app.use(express.json());
 app.use(bookRoutes);
 app.use(todoRoutes);
-
+app.use(authorRoutes);
 
 // ... rest of app.js, e.g. mongoose connection and app.listen()</content></change>
           </changes>
